@@ -1,3 +1,7 @@
+Some guys shilling shitcoins on Twitter. Collected those accounts over several years so you don´t have to. Feel free to share your own list as well. 
+
+Will keep adding. 
+
 @SatoshiFlipper
 @davthewave
 @HeyRhett
