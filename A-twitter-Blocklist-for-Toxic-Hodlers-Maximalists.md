@@ -71,7 +71,6 @@
 @_Kevin_Pham
 @Gemini
 @Frances_Coppola
-@baobab1357
 @cryptomanran
 @natoshisakamato
 @Bitcoin_is_BSV
